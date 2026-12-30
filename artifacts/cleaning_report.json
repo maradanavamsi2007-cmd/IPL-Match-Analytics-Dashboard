@@ -1,0 +1,53 @@
+{
+  "source_file": "ball_by_ball_ipl.csv",
+  "raw_rows": 239693,
+  "raw_columns": 35,
+  "raw_matches": 1005,
+  "dropped_unnamed_columns": [
+    "Unnamed: 0"
+  ],
+  "exact_duplicate_rows_dropped": 0,
+  "cleaned_rows": 239693,
+  "missing_values_raw": {
+    "Method": 227866,
+    "Player Out": 227866,
+    "Runs to Get": 123927,
+    "Player Out Runs": 227866,
+    "Player Out Balls Faced": 227866
+  },
+  "valid_deliveries": 231161,
+  "rebowled_deliveries": 8532,
+  "franchise_renames_applied": {
+    "Delhi Daredevils -> Delhi Capitals": 52769,
+    "Kings XI Punjab -> Punjab Kings": 64249,
+    "Rising Pune Supergiants -> Rising Pune Supergiant": 4300
+  },
+  "dls_target_mismatch_matches": 21,
+  "shortened_inn1_matches": 17,
+  "shortened_inn2_matches": 0,
+  "outcome_mismatch_matches": 0,
+  "missing_winner_matches": 0,
+  "total_excluded_matches_from_ml": 28,
+  "eligible_ml_matches": 977,
+  "split_matches": {
+    "train": 684,
+    "val": 147,
+    "test": 146
+  },
+  "split_date_ranges": {
+    "train": "2008-04-18 to 2019-04-11",
+    "val": "2019-04-12 to 2021-10-13",
+    "test": "2021-10-15 to 2023-05-26"
+  },
+  "split_rows": {
+    "train": 78849,
+    "val": 16941,
+    "test": 17104
+  },
+  "exclusion_breakdown": {
+    "DLS/target mismatch": 11,
+    "DLS/target mismatch; Shortened 1st innings": 10,
+    "Shortened 1st innings": 7
+  },
+  "dataset_note": "Dataset contains 1,005 completed IPL matches (2008-2023) with definitive winners; tied/no-result matches are absent from the source file."
+}

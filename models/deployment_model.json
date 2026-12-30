@@ -1,0 +1,33 @@
+{
+  "selected_key": "random_forest",
+  "selected_name": "Random Forest",
+  "selection_criterion": "Lowest validation Log Loss",
+  "selection_reason": "Lower validation Log Loss (0.4232 vs 0.4359). Logistic Regression remains loaded alongside for exact coefficient-based log-odds explanations.",
+  "numeric_features": [
+    "runs_required",
+    "balls_remaining",
+    "wickets_remaining",
+    "current_score",
+    "target_score",
+    "current_run_rate",
+    "required_run_rate",
+    "run_rate_diff",
+    "wickets_x_balls",
+    "runs_per_wicket_needed"
+  ],
+  "categorical_features": [
+    "batting_team",
+    "bowling_team",
+    "venue"
+  ],
+  "best_lr_params": {
+    "C": 0.05,
+    "max_iter": 1000,
+    "solver": "lbfgs"
+  },
+  "best_rf_params": {
+    "n_estimators": 160,
+    "max_depth": 16,
+    "min_samples_leaf": 60
+  }
+}
