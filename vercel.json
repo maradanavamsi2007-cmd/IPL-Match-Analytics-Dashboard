@@ -2,13 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "api/index.py": {
-      "maxDuration": 300
+      "maxDuration": 300,
+      "excludeFiles": "{public/**,data/**,docs/**,tests/**,screenshots/**}"
     }
   },
   "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/api/index.py"
-    }
+    { "src": "^/(_stcore|media|component|auth)/.*", "dest": "/api/index.py" },
+    { "src": "^/oauth2callback$", "dest": "/api/index.py" },
+    { "src": "^/static/(.*)$", "dest": "/static/$1" },
+    { "src": "^/favicon\\.png$", "dest": "/favicon.png" },
+    { "src": "^/manifest\\.json$", "dest": "/manifest.json" },
+    { "src": "^/(.*)$", "dest": "/index.html" }
   ]
 }
