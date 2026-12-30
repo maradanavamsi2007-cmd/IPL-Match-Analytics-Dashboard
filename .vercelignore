@@ -1,0 +1,12 @@
+data/
+docs/
+screenshots/
+tests/
+__pycache__/
+*.pyc
+.git/
+run.bat
+*.md
+*.log
+.venv/
+venv/
