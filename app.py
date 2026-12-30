@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 from src.data_loader import load_model_metrics, load_summary_stats
-from src.pages import match_simulator, model_lab, overview, player_intel, team_intel
+from views import match_simulator, model_lab, overview, player_intel, team_intel
 from src.ui_components import inject_css
 
 NAV_ITEMS = [
@@ -20,14 +20,6 @@ NAV_ITEMS = [
     "Match Simulator",
     "Data Science & Model Lab",
 ]
-
-NAV_LABELS = {
-    "Overview": "Overview",
-    "Team Intelligence": "Team Intelligence",
-    "Player Intelligence": "Player Intelligence",
-    "Match Simulator": "Match Simulator",
-    "Data Science & Model Lab": "Data Science & Model Lab",
-}
 
 
 def main() -> None:
