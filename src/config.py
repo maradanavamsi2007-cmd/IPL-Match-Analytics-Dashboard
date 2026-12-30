@@ -121,11 +121,3 @@ ACTIVE_IPL_TEAMS = [
     "Lucknow Super Giants",
 ]
 
-PAGES = [
-    ("Overview", ":material/dashboard:"),
-    ("Team Intelligence", ":material/groups:"),
-    ("Player Intelligence", ":material/sports_cricket:"),
-    ("Match Simulator", ":material/speed:"),
-    ("Data Science & Model Lab", ":material/science:"),
-]
-

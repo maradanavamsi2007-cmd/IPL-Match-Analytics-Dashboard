@@ -4,7 +4,7 @@ from __future__ import annotations
 import plotly.graph_objects as go
 import streamlit as st
 
-from src.config import ACTIVE_IPL_TEAMS, COLORS
+from src.config import COLORS
 from src.data_loader import load_models, load_summary_stats
 from src.simulator import (
     MatchState,

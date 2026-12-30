@@ -160,7 +160,6 @@ def render() -> None:
         phase_order = ["Powerplay (1-6)", "Middle (7-15)", "Death (16-20)"]
         pmap = {p["Phase"]: p for p in stats["phase_stats"]}
         p_rr = [pmap[p]["run_rate"] for p in phase_order if p in pmap]
-        p_bpw = [pmap[p]["balls_per_wicket"] for p in phase_order if p in pmap]
         fig_phase = go.Figure()
         fig_phase.add_trace(
             go.Bar(
